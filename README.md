@@ -64,7 +64,7 @@ A responsive e-commerce bookstore with product browsing, search, shopping cart, 
 
 *React, TypeScript, Tailwind CSS, React Router, Framer Motion*
 
-🔗 [Repository](REPOSITORY-LINK)
+🔗 [Repository](https://github.com/Mehdi-Sh20/online-book-store-react.git)
 
 **3. Weather Application**  
 A weather application displaying real-time weather information with interactive temperature conversion.
