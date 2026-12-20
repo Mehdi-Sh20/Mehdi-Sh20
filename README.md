@@ -57,7 +57,7 @@ A responsive bookstore featuring product browsing, search, shopping cart, authen
 
 *Next.js, TypeScript, Tailwind CSS, Context API, JSON Server*
 
-🔗 [Repository](REPOSITORY-LINK)
+🔗 [Repository](https://github.com/Mehdi-Sh20/online-book-store-nextjs.git)
 
 **2. Online Book Store — React**  
 A responsive e-commerce bookstore with product browsing, search, shopping cart, and reusable components.
