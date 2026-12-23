@@ -45,8 +45,8 @@ Tehran, Iran | May 2015 – October 2019
 Specialisation: Artificial Intelligence & Robotics  
 University of Eyvanakey | Tehran, Iran | 2020
 
-**Research Thesis:**  
-*Using Optimized Features to Distinguish Fake Websites from Legitimate Ones*
+**Research Thesis:**
+*Classifying Websites as Fake or Legitimate Using Optimized Features, Neural Networks, and the Human Learning Optimization Algorithm*
 
 ---
 
