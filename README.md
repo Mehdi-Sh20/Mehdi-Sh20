@@ -73,26 +73,28 @@ A full-stack CRUD application for managing books with search functionality and d
 
 🔗 [Repository](https://github.com/Mehdi-Sh20/book-list-app.git)
 
-**4. Weather Application**  
+**4. Books List Manager — React**  
+A book management application featuring CRUD operations, asynchronous API handling, and dynamic UI updates.
+
+*React, JavaScript, CSS*
+
+🔗 [Repository](https://github.com/Mehdi-Sh20/books-list-management.git)
+
+**5. Weather Application**  
 A weather application displaying real-time weather information with interactive temperature conversion.
 
 *HTML, CSS, JavaScript, OpenWeatherMap API*
 
 🔗 [Repository](REPOSITORY-LINK)
 
-**5. React Calculator App**  
+**6. React Calculator App**  
 A responsive calculator featuring custom calculation logic, input validation, and decimal precision handling.
 
 *React, JavaScript, CSS*
 
 🔗 [Repository](REPOSITORY-LINK)
 
-**6. Book List Manager — React**  
-A book management application featuring CRUD operations, asynchronous API handling, and dynamic UI updates.
 
-*React, JavaScript, CSS*
-
-🔗 [Repository](REPOSITORY-LINK)
 
 ---
 
