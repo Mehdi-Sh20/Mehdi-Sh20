@@ -85,7 +85,7 @@ A weather application displaying real-time weather information with interactive 
 
 *HTML, CSS, JavaScript, OpenWeatherMap API*
 
-🔗 [Repository](REPOSITORY-LINK)
+🔗 [Repository](https://github.com/Mehdi-Sh20/local-weather-app.git)
 
 **6. React Calculator App**  
 A responsive calculator featuring custom calculation logic, input validation, and decimal precision handling.
